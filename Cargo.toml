@@ -8,11 +8,10 @@ name = "crypto_converter"
 path = "src/lib.rs"
 
 [dependencies]
-rust_decimal = { version = "1.43.0", default-features = false, features = ["maths"] }
-bs58 = "0.5.1"
-alloy-primitives = { version = "1.7.3", default-features = false }
+rust_decimal = { version = "1.43", default-features = false, features = ["maths"] }
+bs58 = "0.5"
+alloy-primitives = { version = "1.8", default-features = false }
 anyhow = "1"
 log = "0.4"
 
-arkecosystem-crypto = { git = "https://github.com/cryptoishere/rust-crypto.git" }
-arkecosystem-client = { git = "https://github.com/cryptoishere/rust-client.git" }
+arkecosystem-crypto = { git = "https://github.com/cryptoishere/rust-crypto.git", default-features = false, features = ["address"] }
